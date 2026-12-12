@@ -23,6 +23,8 @@ Evaluate email marketing performance and identify opportunities to improve audie
 
 ## Interactive Dashboard
 
+![Email Metrics Dashboard](dashboard.png)
+
 [View Dashboard on Tableau Public](https://public.tableau.com/app/profile/dima.prostunkin/viz/Emailmetrics_17951717186290/Dashboard1)
 
 ## Author
